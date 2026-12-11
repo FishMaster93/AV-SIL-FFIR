@@ -19,12 +19,15 @@ species arrive one at a time. It does not store historical recordings. It combin
 
 | Resource | Link | Size |
 |---|---|---|
-| Six Guangzhou species: audio (`.wav`, hydrophone, 256 kHz) | **Zenodo: https://doi.org/10.5281/zenodo.21888149** | 43 GB |
-| Six Guangzhou species: video (`.mp4`, 854×480, 25 fps) | **Zenodo: https://doi.org/10.5281/zenodo.23623291** | 28 GB |
-| *O. punctatus* (second farm): audio + video | **Zenodo: https://doi.org/10.5281/zenodo.12759731**, plus Parts 2 ([11060370](https://zenodo.org/records/11060370)) and 3 ([11060195](https://zenodo.org/records/11060195)) | ~100 GB |
-| Pre-extracted features + encoder checkpoints | **Zenodo: https://doi.org/10.5281/zenodo.23619403** | 7 GB |
+| Six Guangzhou species: audio (`.wav`, hydrophone, 256 kHz) | Released upon acceptance | 43 GB |
+| Six Guangzhou species: video (`.mp4`, 854×480, 25 fps) | Released upon acceptance | 28 GB |
+| *O. punctatus* (second farm): audio + video | Public dataset, Zenodo: https://doi.org/10.5281/zenodo.12759731, plus Parts 2 ([11060370](https://zenodo.org/records/11060370)) and 3 ([11060195](https://zenodo.org/records/11060195)) | ~100 GB |
+| Pre-extracted features + encoder checkpoints | Released upon acceptance | 7 GB |
 | Data splits (clip-level and session-disjoint) | [`data/manifest.csv`](data/manifest.csv) (in this repository) | 24 MB |
 | Hyperparameters selected on the validation set | [`results/selection/`](results/selection) (in this repository) | – |
+
+To preserve anonymity during double-blind review, the new Guangzhou dataset and the pre-computed features will be
+released upon acceptance.
 
 The dataset covers seven species across seven incremental stages. Each sample is a 2-second clip.
 
@@ -86,7 +89,7 @@ All scripts are run from the repository root.
 
 ## Quick start: run from the released features
 
-1. Download the four `.tar` files from [Zenodo](https://doi.org/10.5281/zenodo.23619403) and unpack them in the repository
+1. Download the four `.tar` feature files (link released upon acceptance) and unpack them in the repository
    root (`for f in AV-SIL-FFIR_*.tar; do tar -xf "$f"; done`) so that you get `features/` and `workspace/`:
 
    ```
@@ -197,7 +200,8 @@ that time goes to the gradient-based baselines and K-S-CI.
 
 ## Full pipeline from raw data
 
-Download the dataset from Zenodo and arrange it as below. You can also point the environment variable `AVSIL_DATA`
+Download the dataset (the Guangzhou data are released upon acceptance; the *O. punctatus* data are
+public on Zenodo) and arrange it as below. You can also point the environment variable `AVSIL_DATA`
 to another directory.
 
 | Source | Destination |
