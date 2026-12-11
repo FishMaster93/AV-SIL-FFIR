@@ -76,7 +76,7 @@ Tested with Python 3.11, PyTorch 2.11 (CUDA 12.8) and a single 24 GB GPU.
 
 ```bash
 # download / clone this repository, then:
-cd AV-SIL-FFIA
+cd AV-SIL-FFIR
 conda create -n avsil python=3.11 -y && conda activate avsil
 pip install torch torchvision --index-url https://download.pytorch.org/whl/cu128   # pick the build for your CUDA
 pip install -r requirements.txt
