@@ -3,8 +3,7 @@
 Code, data splits and selected hyperparameters for
 
 > **Reliability-Aware Audio-Visual Species-Incremental Learning for Fish Feeding Intensity Recognition**
-> Meng Cui, Xianghu Yue, Xinyuan Qian, Jinzheng Zhao, Haohe Liu, Xubo Liu, Daoliang Li, Wenwu Wang.
-> *IEEE Transactions on Emerging Topics in Computational Intelligence* (under review).
+> Anonymous authors (under double-blind review).
 
 HAIL-FFIR learns fish feeding intensity (*None / Weak / Medium / Strong*) from audio and video while new
 species arrive one at a time. It does not store historical recordings. It combines three parts:
@@ -76,7 +75,7 @@ results/selection/        Selected hyperparameters for every method and modality
 Tested with Python 3.11, PyTorch 2.11 (CUDA 12.8) and a single 24 GB GPU.
 
 ```bash
-git clone https://github.com/FishMaster93/AV-SIL-FFIA.git
+# download / clone this repository, then:
 cd AV-SIL-FFIA
 conda create -n avsil python=3.11 -y && conda activate avsil
 pip install torch torchvision --index-url https://download.pytorch.org/whl/cu128   # pick the build for your CUDA
@@ -283,15 +282,7 @@ python tools/prior_sweep.py ave ks && python tools/plot_prior_sweep.py
 
 ## Citation
 
-```bibtex
-@article{cui2026hailffir,
-  title   = {Reliability-Aware Audio-Visual Species-Incremental Learning for Fish Feeding Intensity Recognition},
-  author  = {Cui, Meng and Yue, Xianghu and Qian, Xinyuan and Zhao, Jinzheng and Liu, Haohe and Liu, Xubo and Li, Daoliang and Wang, Wenwu},
-  journal = {IEEE Transactions on Emerging Topics in Computational Intelligence},
-  year    = {2026},
-  note    = {under review}
-}
-```
+The citation will be added after the review process.
 
 ## Acknowledgements
 
